@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details — SARD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#9E421A',
+        'success': '#2E6F40',
+        'warning': '#A66315',
+        'light-primary': '#050E1C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2432',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#9E421A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCE',
+        'light-on-secondary-container': '#370E00',
+        'light-tertiary': '#53452C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6DFBD',
+        'light-on-tertiary-container': '#251A05',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#E1E2E8',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#75777C',
+        'light-outline-variant': '#C5C6CC',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#BEC7DA',
+        'dark-primary': '#BEC7DA',
+        'dark-on-primary': '#131C2A',
+        'dark-primary-container': '#1B2432',
+        'dark-on-primary-container': '#DAE3F6',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#370E00',
+        'dark-secondary-container': '#7E2C03',
+        'dark-on-secondary-container': '#FFDBCE',
+        'dark-tertiary': '#D9C4A3',
+        'dark-on-tertiary': '#251A05',
+        'dark-tertiary-container': '#3B2E17',
+        'dark-on-tertiary-container': '#F6DFBD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#410002',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#45474C',
+        'dark-on-surface-variant': '#C5C6CC',
+        'dark-outline': '#8F9096',
+        'dark-outline-variant': '#45474C',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#565F6F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Crimson+Pro:wght@400;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Header -->
+    <header class="h-14 px-page-margin flex items-center justify-between bg-light-surface sticky top-0 z-20 border-b border-light-outline-variant/40">
+      <a href="../home/Home.html" aria-label="Back" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Book Details</span>
+      <button type="button" onclick="toggleFavorite(this)" aria-label="Save to Favorites" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+      <!-- Availability Logic Preview Switcher -->
+      <div class="grid grid-cols-4 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container">
+        <button type="button" onclick="loadBook(&#39;silences&#39;, this)" class="px-gutter-xs py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm text-center">Both</button>
+        <button type="button" onclick="loadBook(&#39;botanist&#39;, this)" class="px-gutter-xs py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm text-center">E-Book</button>
+        <button type="button" onclick="loadBook(&#39;salt&#39;, this)" class="px-gutter-xs py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm text-center">Audio</button>
+        <button type="button" onclick="loadBook(&#39;meridian&#39;, this)" class="px-gutter-xs py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm text-center">Preview</button>
+      </div>
+
+      <!-- Cover & Primary Book Information -->
+      <section class="flex flex-col items-center text-center gap-gutter-lg">
+        <img id="book-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCUihEXI6lBHQVP382yNaWrA5MJETGOZmndKON5kz_7Q9blxCBQLG-GWM3dxuKMG19zAE7rTLFMH7qJ_sEdF9k7X_d7mWi53PYtW6JknT1UZyiNXUjYaS0T-_Qc5eGyg86bw9CBWxyOHIQmuwuoLYEDW6QYOzNAh_fPxk0a6Oh2g09SIjNDxez5JZ9zWrq4rFjMRIgq0UeQOAzJTO0Bfx1oDo5-UAqMoi4cyIj6_ZwLYrp5uog0jGXFBg" alt="Book cover" class="w-44 aspect-[2/3] rounded-md object-cover shadow-lg">
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="book-genre" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Essays &amp; Design</span>
+          <h1 id="book-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">The Architecture of Quiet</h1>
+          <p id="book-author" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant">Elena Rostova</p>
+          <div class="flex items-center justify-center gap-gutter-sm pt-gutter-xs text-light-on-surface">
+            <span class="material-symbols-outlined text-[16px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span id="book-rating" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">4.9</span>
+            <span id="book-reviews-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(1,284 reviews)</span>
+          </div>
+        </div>
+
+        <!-- Three Main Book Actions (Dynamically Shown by Availability) -->
+        <div id="action-container" class="w-full flex flex-col gap-gutter-sm">
+          <!-- A. PREVIEW -->
+          <button id="btn-preview" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="toggleSampleModal(true)" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">Preview Book</span>
+          </button>
+
+          <div class="w-full flex items-center gap-gutter-sm">
+            <!-- B. DOWNLOAD -->
+            <button id="btn-download" type="button" onclick="startDownload()" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span id="download-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+              <span id="download-label" data-design-text-token="label-lg">Download</span>
+            </button>
+
+            <!-- C. LISTEN -->
+            <a id="btn-listen" href="../audiobook-player/AudiobookPlayer.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">headphones</span>
+              <span data-design-text-token="label-lg">Listen</span>
+            </a>
+          </div>
+
+          <!-- Download Progress & Status -->
+          <div id="download-status-box" class="hidden rounded-lg bg-light-surface-container-low border border-light-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs text-left">
+            <div class="flex items-center justify-between">
+              <span id="download-status-text" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Downloading for offline reading...</span>
+              <span id="download-percent" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">0%</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-light-surface-container-highest overflow-hidden">
+              <div id="download-bar" class="h-full w-0 bg-light-secondary rounded-full transition-all duration-state-change"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book Metadata (Page Count & Audio Duration shown when applicable) -->
+      <section id="metadata-grid" class="grid grid-cols-3 gap-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant/40 p-gutter-lg text-center">
+        <div id="meta-pages" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Pages</span>
+          <span id="meta-pages-val" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">312 pp</span>
+        </div>
+        <div id="meta-audio" class="flex flex-col gap-gutter-xs border-l border-light-outline-variant/40">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Audio</span>
+          <span id="meta-audio-val" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">7h 45m</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs border-l border-light-outline-variant/40">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Language</span>
+          <span id="meta-lang-val" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">English</span>
+        </div>
+      </section>
+
+      <!-- Description & Publication Info -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Synopsis</h2>
+        <p id="book-synopsis" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          In twelve luminous essays, architect Elena Rostova traces how light, proportion, and acoustic stillness shape our inner lives—from Kyoto timber pavilions to limestone courtyards in Andalusia.
+        </p>
+        <div class="pt-gutter-xs flex flex-col gap-gutter-xs text-light-on-surface-variant">
+          <p id="book-pub" data-design-text-token="body-sm" class="font-body text-body-sm">
+            Published by <span class="text-light-on-surface font-medium">SARD Press</span> · October 2025 · ISBN 978-1-95402-118-4
+          </p>
+          <p id="book-narrator" data-design-text-token="body-sm" class="font-body text-body-sm">
+            Narrated by <span class="text-light-on-surface font-medium">Clara Whitfield</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Reader Reviews -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Reader Reviews</h2>
+          <button type="button" onclick="toggleAllReviews(this)" data-design-text-token="label-md" class="font-label text-label-md text-light-secondary hover:underline">View All Reviews</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant/30 p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Omar Haddad</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nov 18, 2026</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">5.0 ★</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              &#34;Switching between the e-book on my commute and the audiobook at night felt effortless. Chapter 7 alone is worth the read.&#34;
+            </p>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant/30 p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Maya Al-Khoury</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nov 04, 2026</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">4.8 ★</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              &#34;Quiet, observant prose. The offline download made my flight across the Atlantic fly by.&#34;
+            </p>
+          </article>
+
+          <article id="extra-review" class="hidden rounded-lg bg-light-surface-container-low border border-light-outline-variant/30 p-gutter-lg flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Daniel Vance</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Oct 22, 2026</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">5.0 ★</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              &#34;A rare meditation on space and stillness. Clara Whitfield&#39;s narration captures every pause.&#34;
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Interactive In-App Book Preview Interface -->
+  <div id="sample-modal" class="hidden fixed inset-0 z-50 bg-light-primary/60 items-end justify-center max-w-md mx-auto">
+    <div class="w-full rounded-t-xl bg-light-surface p-gutter-xl flex flex-col gap-gutter-lg shadow-xl">
+      <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-gutter-md">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">In-App Book Preview · Chapter 1</span>
+          <h3 id="preview-chapter-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Weight of Morning Light</h3>
+        </div>
+        <button type="button" onclick="toggleSampleModal(false)" aria-label="Close preview" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <p id="preview-text" data-design-text-token="body-lg" class="font-headline text-body-lg text-light-on-surface text-pretty">
+          Every room remembers the hour it was built for. Some rooms belong to dusk, holding warmth in thick plaster walls long after the street cools; others wake only at dawn, when a single ribbon of pale sun crosses the threshold.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button type="button" onclick="toggleSampleModal(false)" class="py-gutter-md rounded-full bg-light-surface-container text-light-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">Close</span>
+        </button>
+        <a href="../ebook-reader/EbookReader.html" class="inline-flex items-center justify-center py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Continue Reading</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="c422f62ec7d6738a===../../images/cover_silences.jpg|||a3ee62d286740cfa===../../images/cover_night_botanist.jpg|||663adb13e001905d===../../images/cover_salt_wind.jpg|||cdd6b8fdcdfe98a1===../../images/cover_glass_meridian.jpg">
+    const BOOKS = {
+      silences: {
+        cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCUihEXI6lBHQVP382yNaWrA5MJETGOZmndKON5kz_7Q9blxCBQLG-GWM3dxuKMG19zAE7rTLFMH7qJ_sEdF9k7X_d7mWi53PYtW6JknT1UZyiNXUjYaS0T-_Qc5eGyg86bw9CBWxyOHIQmuwuoLYEDW6QYOzNAh_fPxk0a6Oh2g09SIjNDxez5JZ9zWrq4rFjMRIgq0UeQOAzJTO0Bfx1oDo5-UAqMoi4cyIj6_ZwLYrp5uog0jGXFBg',
+        genre: 'Essays & Design',
+        title: 'The Architecture of Quiet',
+        author: 'Elena Rostova',
+        rating: '4.9',
+        reviewsCount: '(1,284 reviews)',
+        pages: '312 pp',
+        audio: '7h 45m',
+        lang: 'English',
+        synopsis: 'In twelve luminous essays, architect Elena Rostova traces how light, proportion, and acoustic stillness shape our inner lives—from Kyoto timber pavilions to limestone courtyards in Andalusia.',
+        pub: 'Published by SARD Press · October 2025 · ISBN 978-1-95402-118-4',
+        narrator: 'Narrated by Clara Whitfield',
+        canPreview: true,
+        canDownload: true,
+        canListen: true
+      },
+      botanist: {
+        cover: 'https://lh3.googleusercontent.com/aida/ALJJyrDMRpQ08VMuqL0smyS9PkukzS47A_dl-i62L6uhtkXgHcqybSYG6l95uOpQRq9mNoL23b2ZvkzSUDo0_Q4WKERaJ76r2F8UuX8Jqnp4c09v2lv_9BTmbtbyf54VAozJexRjYKDmtpCeUZAztno65onzTdUmMHjwIV_NxG33Vsjc_1JVlrZptdTMlNzFgM2rteC9ilTUHjARmUAtsSrkl_KxuYHYuB_KHWa0gMNiuHXUxMgYCVGIn2BLuYVgnxI9',
+        genre: 'Literary Fiction',
+        title: 'The Night Botanist',
+        author: 'Clara Vance',
+        rating: '4.7',
+        reviewsCount: '(642 reviews)',
+        pages: '284 pp',
+        audio: null,
+        lang: 'English',
+        synopsis: 'An archivist at the Kew Conservatory uncovers a century-old ledger of nocturnal flora, pulling her into an unspoken correspondence across three generations.',
+        pub: 'Published by Harbor & Reed · August 2025 · ISBN 978-1-95402-204-4',
+        narrator: null,
+        canPreview: true,
+        canDownload: true,
+        canListen: false
+      },
+      salt: {
+        cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAnBx4fRTwAlPAgmF2vO1IJzzT7iv1ptceXi0MbYsCR7CWr6WMXWJ7fGus3CeIs-eBgZWRxTCXQTwbAajwe8u--NjTz_7ful86LJzHZWrgvZ_MW0gch3KEZrPCqDxDZzof2tRYgnL3XR0QuY0NZvmOUEDElfzUGuRyahPWJgBPU_icFYgu-eGiWQ6MOwjybfINxQhsxITKAg-dMDy3wmSnlv86j1Ua9z-hDh5DAVTAu3osOUwtY2VmK5g',
+        genre: 'Audio Original',
+        title: 'Salt & Monsoon',
+        author: 'Tariq Al-Mansoor',
+        rating: '4.9',
+        reviewsCount: '(918 reviews)',
+        pages: null,
+        audio: '9h 15m',
+        lang: 'English',
+        synopsis: 'Recorded with spatial harbor acoustics, this sweeping maritime drama follows two siblings navigating the spice routes between Muscat and Zanzibar.',
+        pub: 'SARD Audio Original · September 2025 · Unabridged',
+        narrator: 'Narrated by Zayd Kareem',
+        canPreview: false,
+        canDownload: false,
+        canListen: true
+      },
+      meridian: {
+        cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCyNCXpTiXBSKw8GCoHBtI0405QaF4yb6DiPBKeSzA-pAybySZMMK6_7b2FugKizWRipKsJr6VJgQs5Mlmsqi50j-rSfOPRuYMEDvhHOMS676S4T1GSdmbRQZt-hi0qeLPDaGm3K4A2FklRGP4VlxA1pPsZl3_PZ1jqqXQ7o95PRgC3NBxrlLxkpKpjDM89l20Wg8ZMC_4CF54ZLMsId99E7M5ECG5adfaaXY9B_eqoQbPAeMMtpP-DJ3hLyDGnFQ',
+        genre: 'Advance Excerpt',
+        title: 'The Glass Meridian',
+        author: 'Kenji Takahashi',
+        rating: '4.8',
+        reviewsCount: '(114 reviews)',
+        pages: '42 pp excerpt',
+        audio: null,
+        lang: 'English',
+        synopsis: 'An exclusive pre-publication excerpt from Kenji Takahashi’s forthcoming novel about a cartographer mapping vanished islands in the Seto Inland Sea.',
+        pub: 'SARD Advance Edition · Releasing Spring 2027',
+        narrator: null,
+        canPreview: true,
+        canDownload: false,
+        canListen: false
+      }
+    };
+
+    function loadBook(id, btn) {
+      const b = BOOKS[id] || BOOKS.silences;
+      if (btn) {
+        btn.parentElement.querySelectorAll('button').forEach(el => {
+          el.className = 'px-gutter-xs py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm text-center';
+        });
+        btn.className = 'px-gutter-xs py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm text-center';
+      }
+
+      document.getElementById('book-cover').src = b.cover;
+      document.getElementById('book-genre').textContent = b.genre;
+      document.getElementById('book-title').textContent = b.title;
+      document.getElementById('book-author').textContent = b.author;
+      document.getElementById('book-rating').textContent = b.rating;
+      document.getElementById('book-reviews-count').textContent = b.reviewsCount;
+      document.getElementById('book-synopsis').textContent = b.synopsis;
+      document.getElementById('book-pub').textContent = b.pub;
+
+      const narratorEl = document.getElementById('book-narrator');
+      narratorEl.classList.toggle('hidden', !b.narrator);
+      if (b.narrator) narratorEl.textContent = b.narrator;
+
+      // Availability logic for the 3 main actions
+      document.getElementById('btn-preview').classList.toggle('hidden', !b.canPreview);
+      document.getElementById('btn-download').classList.toggle('hidden', !b.canDownload);
+      document.getElementById('btn-listen').classList.toggle('hidden', !b.canListen);
+      document.getElementById('download-status-box').classList.add('hidden');
+
+      // Metadata visibility (Page count / Audio duration when applicable)
+      const metaPages = document.getElementById('meta-pages');
+      const metaAudio = document.getElementById('meta-audio');
+      metaPages.classList.toggle('hidden', !b.pages);
+      metaAudio.classList.toggle('hidden', !b.audio);
+      if (b.pages) document.getElementById('meta-pages-val').textContent = b.pages;
+      if (b.audio) document.getElementById('meta-audio-val').textContent = b.audio;
+
+      const cols = 1 + (b.pages ? 1 : 0) + (b.audio ? 1 : 0);
+      document.getElementById('metadata-grid').className = `grid grid-cols-${cols} gap-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant/40 p-gutter-lg text-center`;
+    }
+
+    function startDownload() {
+      const box = document.getElementById('download-status-box');
+      const bar = document.getElementById('download-bar');
+      const pct = document.getElementById('download-percent');
+      const status = document.getElementById('download-status-text');
+      const icon = document.getElementById('download-icon');
+      const label = document.getElementById('download-label');
+
+      box.classList.remove('hidden');
+      let progress = 35;
+      bar.style.width = progress + '%';
+      pct.textContent = progress + '%';
+      status.textContent = 'Downloading for offline access...';
+
+      setTimeout(() => {
+        bar.style.width = '100%';
+        pct.textContent = '100%';
+        status.textContent = 'Downloaded · Available offline';
+        icon.textContent = 'download_done';
+        label.textContent = 'Downloaded';
+      }, 400);
+    }
+
+    function toggleFavorite(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isSaved = icon.textContent === 'favorite';
+      icon.textContent = isSaved ? 'favorite_border' : 'favorite';
+      icon.style.fontVariationSettings = isSaved ? "'FILL' 0" : "'FILL' 1";
+      btn.classList.toggle('text-light-secondary', !isSaved);
+    }
+
+    function toggleSampleModal(open) {
+      const modal = document.getElementById('sample-modal');
+      modal.classList.toggle('hidden', !open);
+      modal.classList.toggle('flex', open);
+    }
+
+    function toggleAllReviews(btn) {
+      const extra = document.getElementById('extra-review');
+      const isHidden = extra.classList.contains('hidden');
+      extra.classList.toggle('hidden', !isHidden);
+      extra.classList.toggle('flex', isHidden);
+      btn.textContent = isHidden ? 'Show Fewer' : 'View All Reviews';
+    }
+
+    // Read ?book= param if opened from Home or Explore
+    (function initFromQuery() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const book = params.get('book');
+        if (book && BOOKS[book]) loadBook(book, null);
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

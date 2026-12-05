@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010815223285",
+    "project_id": "sard-4e77a",
+    "storage_bucket": "sard-4e77a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010815223285:android:65c2393e2fb7ad64f18cbc",
+        "android_client_info": {
+          "package_name": "com.sard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTqSLt1vPvyXyjSjd0G8NgqhFPusR7wV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

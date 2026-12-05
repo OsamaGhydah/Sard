@@ -1,0 +1,22 @@
+diff --git a/node_modules/rn-amazon-payment-services/android/build.gradle b/node_modules/rn-amazon-payment-services/android/build.gradle
+index c6ae705..5868d49 100644
+--- a/node_modules/rn-amazon-payment-services/android/build.gradle
++++ b/node_modules/rn-amazon-payment-services/android/build.gradle
+@@ -3,7 +3,7 @@ buildscript {
+         repositories {
+             google()
+             mavenCentral()
+-            jcenter()
++            mavenCentral()
+         }
+ 
+         dependencies {
+@@ -50,7 +50,7 @@ repositories {
+     }
+     google()
+     mavenCentral()
+-    jcenter()
++    mavenCentral()
+     maven { url "https://android-sdk.payfort.com" }
+ }
+ 
