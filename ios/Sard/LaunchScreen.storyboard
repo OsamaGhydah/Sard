@@ -36,6 +36,6 @@
         </scene>
     </scenes>
     <resources>
-        <image name="SplashLogo" width="200" height="200"/>
+        <image name="SplashLogo" width="160" height="160"/>
     </resources>
 </document>

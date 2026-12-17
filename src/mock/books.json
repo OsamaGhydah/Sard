@@ -1,0 +1,333 @@
+{
+  "categories": [
+    { "id": "literary-fiction", "name": "Literary Fiction", "icon": "book" },
+    { "id": "essays-memoir", "name": "Essays & Memoir", "icon": "feather" },
+    { "id": "design-cities", "name": "Design & Cities", "icon": "building" },
+    { "id": "audio-originals", "name": "Audio Originals", "icon": "waveform" }
+  ],
+  "featuredCollection": {
+    "id": "winter-salon",
+    "label": "Winter Salon",
+    "title": "Cities, Memory & Solitude",
+    "description": "Curated essays and narrated memoirs for unhurried evenings.",
+    "bookIds": ["architecture-of-quiet", "letters-from-andalusia", "cities-of-paper-and-brass", "salt-and-monsoon", "the-glass-meridian"]
+  },
+  "trendingSearches": ["Elena Rostova", "Architecture", "Andalusia"],
+  "books": [
+    {
+      "id": "architecture-of-quiet",
+      "title": "The Architecture of Quiet",
+      "author": "Elena Rostova",
+      "narrator": "Clara Whitfield",
+      "categoryId": "design-cities",
+      "genre": "Essays & Design",
+      "formats": ["ebook", "audio"],
+      "language": "English",
+      "pages": 312,
+      "audioDurationSec": 27900,
+      "price": 16.0,
+      "rating": 4.9,
+      "reviewsCount": 1284,
+      "publisher": "SARD Press",
+      "publishedAt": "2025-10-01",
+      "isbn": "978-1-95402-118-4",
+      "tags": ["featured", "trending"],
+      "badge": "#1 in Design Essays",
+      "cover": { "background": "#1B2432", "accent": "#D9C4A3" },
+      "synopsis": "In twelve luminous essays, architect Elena Rostova traces how light, proportion, and acoustic stillness shape our inner lives, from Kyoto timber pavilions to limestone courtyards in Andalusia.",
+      "chapters": [
+        {
+          "id": "c6",
+          "title": "Thresholds",
+          "durationSec": 1980,
+          "paragraphs": [
+            "Every room begins at its edge. Before we notice the ceiling or the window, the body has already registered the step down, the cooler air, the change in sound beneath our feet.",
+            "The old builders understood the threshold as a pause written in stone. It asked the visitor to slow, to adjust, to arrive."
+          ]
+        },
+        {
+          "id": "c7",
+          "title": "Rooms Built for Morning Light",
+          "durationSec": 2460,
+          "paragraphs": [
+            "In the older quarters of Cordoba, builders oriented their inner courtyards not toward the street, but toward the quiet geometry of the sky. A narrow threshold moderated the glare of noon while inviting the cooler blue of early morning across limewashed stone.",
+            "To read in such a room is to notice how silence has texture. The rustle of a turned page carries differently when the ceiling is timbered in cedar; even thought slows down to match the cadence of shadow moving across the floor.",
+            "When we design digital spaces for reading, we rarely ask what our eyes miss from paper: not nostalgia, but rest. A surface that does not shout, and margins wide enough for breath."
+          ]
+        },
+        {
+          "id": "c8",
+          "title": "The Acoustics of Stone",
+          "durationSec": 2100,
+          "paragraphs": [
+            "Stone remembers sound for a moment longer than wood. In a vaulted cistern, a single word returns to you softened, as if the room had considered it first.",
+            "We build loud cities and then search for quiet in headphones. The older answer was to let the walls do the listening."
+          ]
+        }
+      ],
+      "reviews": [
+        { "user": "Omar Haddad", "date": "2026-11-18", "rating": 5.0, "text": "Switching between the e-book on my commute and the audiobook at night felt effortless. Chapter 7 alone is worth the read." },
+        { "user": "Maya Al-Khoury", "date": "2026-11-04", "rating": 4.8, "text": "Quiet, observant prose. The offline download made my flight across the Atlantic fly by." },
+        { "user": "Daniel Vance", "date": "2026-10-22", "rating": 5.0, "text": "A rare meditation on space and stillness. Clara Whitfield's narration captures every pause." }
+      ]
+    },
+    {
+      "id": "salt-and-monsoon",
+      "title": "Salt & Monsoon",
+      "author": "Tariq Al-Mansoor",
+      "narrator": "Zayd Kareem",
+      "categoryId": "audio-originals",
+      "genre": "Literary Fiction",
+      "formats": ["audio"],
+      "language": "English",
+      "pages": null,
+      "audioDurationSec": 33300,
+      "price": 14.99,
+      "rating": 4.7,
+      "reviewsCount": 864,
+      "publisher": "SARD Audio",
+      "publishedAt": "2025-06-14",
+      "isbn": "978-1-95402-207-5",
+      "tags": ["recommended"],
+      "badge": null,
+      "cover": { "background": "#9E421A", "accent": "#FFDBCE" },
+      "synopsis": "A harbor town on the edge of the monsoon, a family of salt traders, and the summer a stranger arrives with letters no one remembers writing.",
+      "chapters": [
+        { "id": "c3", "title": "Letters in the Monsoon", "durationSec": 1450, "paragraphs": [] },
+        { "id": "c4", "title": "The Harbor at Dusk", "durationSec": 1842, "paragraphs": [] },
+        { "id": "c5", "title": "Cedar & Salt", "durationSec": 1275, "paragraphs": [] },
+        { "id": "c6", "title": "The Lantern Market", "durationSec": 1610, "paragraphs": [] }
+      ],
+      "reviews": [
+        { "user": "Lina Saleh", "date": "2026-09-30", "rating": 4.6, "text": "Zayd Kareem's voice carries the sea in it. I listened twice." }
+      ]
+    },
+    {
+      "id": "the-night-botanist",
+      "title": "The Night Botanist",
+      "author": "Clara Vance",
+      "narrator": null,
+      "categoryId": "literary-fiction",
+      "genre": "Literary Fiction",
+      "formats": ["ebook"],
+      "language": "English",
+      "pages": 284,
+      "audioDurationSec": null,
+      "price": 12.5,
+      "rating": 4.6,
+      "reviewsCount": 512,
+      "publisher": "Harrow & Finch",
+      "publishedAt": "2024-03-20",
+      "isbn": "978-0-31455-902-1",
+      "tags": ["recommended"],
+      "badge": null,
+      "cover": { "background": "#2E4A3A", "accent": "#F6DFBD" },
+      "synopsis": "A reclusive botanist catalogs the flowers that open only after midnight, and discovers that her garden is keeping a record of its own.",
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "Moonflower",
+          "durationSec": null,
+          "paragraphs": [
+            "The moonflowers opened at eleven, as they always did, unfolding with a sound so faint that Ines had to hold her breath to hear it.",
+            "She wrote the time in the ledger, then the temperature, then a word she had not planned to write: waiting."
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "The Ledger",
+          "durationSec": null,
+          "paragraphs": [
+            "The ledger had belonged to her grandmother, and before that to someone whose handwriting leaned like grass in wind.",
+            "Some entries described plants Ines had never seen. One described her."
+          ]
+        }
+      ],
+      "reviews": [
+        { "user": "Hana Ito", "date": "2026-08-12", "rating": 4.5, "text": "Strange and gentle. Best read late at night." }
+      ]
+    },
+    {
+      "id": "letters-from-andalusia",
+      "title": "Letters from Andalusia",
+      "author": "Nadia Benali",
+      "narrator": "Nadia Benali",
+      "categoryId": "essays-memoir",
+      "genre": "Literary Memoir",
+      "formats": ["ebook", "audio"],
+      "language": "English & Arabic",
+      "bilingual": true,
+      "pages": 248,
+      "audioDurationSec": 23400,
+      "price": 13.5,
+      "rating": 4.9,
+      "reviewsCount": 2031,
+      "publisher": "SARD Press",
+      "publishedAt": "2026-02-10",
+      "isbn": "978-1-95402-301-0",
+      "tags": ["trending"],
+      "badge": "#1 in Literary Memoir",
+      "cover": { "background": "#53452C", "accent": "#F6DFBD" },
+      "synopsis": "A year of letters written from Granada to a grandmother in Fes, moving between two languages, two cities, and the patience of old gardens.",
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "First Letter, Granada",
+          "durationSec": 1520,
+          "paragraphs": [
+            "Dear Teta, the light here falls the way you described it, slowly, as if it were in no hurry to reach the ground.",
+            "I have found a room with a window onto a courtyard of orange trees. In the mornings the fountain is the only voice."
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "Second Letter, The Albaicín",
+          "durationSec": 1690,
+          "paragraphs": [
+            "Today I lost my way on purpose. The streets here are written like sentences that keep changing their minds.",
+            "An old man sold me figs and asked where I was from. I gave him two answers and he accepted both."
+          ]
+        }
+      ],
+      "reviews": [
+        { "user": "Youssef Amrani", "date": "2026-10-03", "rating": 5.0, "text": "Reading it in both languages side by side was a gift." }
+      ]
+    },
+    {
+      "id": "the-glass-meridian",
+      "title": "The Glass Meridian",
+      "author": "Kenji Takahashi",
+      "narrator": null,
+      "categoryId": "literary-fiction",
+      "genre": "Literary Fiction",
+      "formats": ["ebook"],
+      "language": "English",
+      "pages": 312,
+      "audioDurationSec": null,
+      "price": 13.99,
+      "rating": 4.8,
+      "reviewsCount": 740,
+      "publisher": "Northlight",
+      "publishedAt": "2026-11-20",
+      "isbn": "978-1-80044-612-3",
+      "tags": ["new"],
+      "badge": "Recently Added",
+      "cover": { "background": "#3B5068", "accent": "#EBF1FF" },
+      "synopsis": "A cartographer is hired to map a coastline that changes every time it is surveyed. The only fixed point is a glass lighthouse no one admits to building.",
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "Survey",
+          "durationSec": null,
+          "paragraphs": [
+            "On the first morning the coast ran north. On the second, it curved politely to the east, as though it had remembered an appointment.",
+            "Sato redrew the line and said nothing. The lighthouse watched him do it."
+          ]
+        }
+      ],
+      "reviews": [
+        { "user": "Ava Lindqvist", "date": "2026-11-28", "rating": 4.8, "text": "Precise, eerie and beautifully paced." }
+      ]
+    },
+    {
+      "id": "cities-of-paper-and-brass",
+      "title": "Cities of Paper & Brass",
+      "author": "Julian Mercer",
+      "narrator": "Rhys Calder",
+      "categoryId": "design-cities",
+      "genre": "Design & Cities",
+      "formats": ["ebook", "audio"],
+      "language": "English",
+      "pages": 356,
+      "audioDurationSec": 30600,
+      "price": 15.5,
+      "rating": 4.5,
+      "reviewsCount": 388,
+      "publisher": "Harrow & Finch",
+      "publishedAt": "2025-09-05",
+      "isbn": "978-0-31455-944-1",
+      "tags": ["featured"],
+      "badge": null,
+      "cover": { "background": "#7A5B2E", "accent": "#FDF9F3" },
+      "synopsis": "A walking history of ten cities told through their maps, their market scales, and the people who drew the lines between them.",
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "The Scale Makers",
+          "durationSec": 2200,
+          "paragraphs": [
+            "Every market began with an argument about weight. The brass scale settled it, and the city grew around the settlement.",
+            "Mercer follows the scale makers of three ports and finds the same quiet trade in each: trust, sold by the ounce."
+          ]
+        }
+      ],
+      "reviews": [
+        { "user": "Sami Nasser", "date": "2026-07-19", "rating": 4.4, "text": "Dense in the best way. The audio edition is excellent for walks." }
+      ]
+    },
+    {
+      "id": "the-cartographers-daughter",
+      "title": "The Cartographer's Daughter",
+      "author": "Amira Haddad",
+      "narrator": "Leila Farah",
+      "categoryId": "audio-originals",
+      "genre": "Audio Original",
+      "formats": ["audio"],
+      "language": "Arabic",
+      "pages": null,
+      "audioDurationSec": 19800,
+      "price": 11.99,
+      "rating": 4.7,
+      "reviewsCount": 455,
+      "publisher": "SARD Audio",
+      "publishedAt": "2026-10-08",
+      "isbn": "978-1-95402-415-4",
+      "tags": ["new", "trending"],
+      "badge": "New Audio Original",
+      "cover": { "background": "#050E1C", "accent": "#FFB599" },
+      "synopsis": "Told in eight episodes, a young woman retraces her father's unfinished maps across the Levant and finds the places he left blank on purpose.",
+      "chapters": [
+        { "id": "c1", "title": "The Blank Margin", "durationSec": 2400, "paragraphs": [] },
+        { "id": "c2", "title": "Road to the Coast", "durationSec": 2550, "paragraphs": [] },
+        { "id": "c3", "title": "The Olive Grove", "durationSec": 2310, "paragraphs": [] }
+      ],
+      "reviews": [
+        { "user": "Rana Khalil", "date": "2026-11-10", "rating": 4.9, "text": "Leila Farah's narration is haunting." }
+      ]
+    },
+    {
+      "id": "small-hours",
+      "title": "Small Hours",
+      "author": "Theo Ashgrove",
+      "narrator": null,
+      "categoryId": "essays-memoir",
+      "genre": "Essays & Memoir",
+      "formats": ["ebook"],
+      "language": "English",
+      "pages": 196,
+      "audioDurationSec": null,
+      "price": 9.99,
+      "rating": 4.4,
+      "reviewsCount": 221,
+      "publisher": "Northlight",
+      "publishedAt": "2023-12-01",
+      "isbn": "978-1-80044-133-3",
+      "tags": [],
+      "badge": null,
+      "cover": { "background": "#45474C", "accent": "#E6E2DC" },
+      "synopsis": "Short essays written between midnight and dawn, on insomnia, night trains, and the people who keep cities running while they sleep.",
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "Three in the Morning",
+          "durationSec": null,
+          "paragraphs": [
+            "Three in the morning is a country with its own customs. The bakers know them, and the nurses, and the man who washes the tram windows.",
+            "I moved there for a year without meaning to."
+          ]
+        }
+      ],
+      "reviews": []
+    }
+  ]
+}

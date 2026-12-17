@@ -1,0 +1,118 @@
+{
+  "_note": "MOCK DATA FOR TESTING ONLY. Passwords are stored as salted, iterated SHA-256 hashes (200 rounds). See src/mock/README.md for test credentials.",
+  "hashIterations": 200,
+  "users": [
+    {
+      "id": "u_layla",
+      "fullName": "Layla Mansour",
+      "email": "layla@sard.library",
+      "salt": "abcf45f1e1adafea2a9bed61d2c2fea1",
+      "passwordHash": "a282aed0388ae739affeafd99d0ff9b25bfc81fd143138e95a642c14a76e9724",
+      "avatarColor": "#9E421A",
+      "plan": {
+        "name": "SARD Plus",
+        "status": "active",
+        "headline": "Unlimited Audiobooks & Essays",
+        "renewsAt": "2027-01-12",
+        "pricePerMonth": 9.99
+      },
+      "booksReadThisYear": 14,
+      "preferences": {
+        "languages": "English & Arabic",
+        "readingReminders": true,
+        "wifiOnlyDownloads": true
+      },
+      "library": {
+        "purchased": [
+          "architecture-of-quiet",
+          "salt-and-monsoon",
+          "the-night-botanist",
+          "letters-from-andalusia"
+        ],
+        "downloaded": [
+          "architecture-of-quiet",
+          "salt-and-monsoon",
+          "letters-from-andalusia"
+        ],
+        "favorites": [
+          "the-glass-meridian",
+          "cities-of-paper-and-brass"
+        ],
+        "progress": {
+          "architecture-of-quiet": {
+            "percent": 64,
+            "chapterIndex": 1,
+            "positionSec": 0,
+            "mode": "ebook",
+            "updatedAt": "2026-12-04T21:10:00Z"
+          },
+          "salt-and-monsoon": {
+            "percent": 40,
+            "chapterIndex": 1,
+            "positionSec": 738,
+            "mode": "audio",
+            "updatedAt": "2026-12-03T19:30:00Z"
+          },
+          "the-night-botanist": {
+            "percent": 100,
+            "chapterIndex": 1,
+            "positionSec": 0,
+            "mode": "ebook",
+            "updatedAt": "2026-11-20T22:00:00Z"
+          },
+          "letters-from-andalusia": {
+            "percent": 18,
+            "chapterIndex": 0,
+            "positionSec": 0,
+            "mode": "ebook",
+            "updatedAt": "2026-11-29T08:15:00Z"
+          }
+        },
+        "purchases": [
+          {
+            "bookId": "architecture-of-quiet",
+            "price": 16,
+            "date": "2025-11-02"
+          },
+          {
+            "bookId": "salt-and-monsoon",
+            "price": 14.99,
+            "date": "2026-01-15"
+          },
+          {
+            "bookId": "the-night-botanist",
+            "price": 12.5,
+            "date": "2026-03-08"
+          },
+          {
+            "bookId": "letters-from-andalusia",
+            "price": 13.5,
+            "date": "2026-02-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u_demo",
+      "fullName": "Demo Reader",
+      "email": "demo@sard.library",
+      "salt": "3330e1d9791374bd9faedc42a9edc8d8",
+      "passwordHash": "363b65d663f0193eaed8146c29a80832a1257b7fa35a50d97de812d2d7aff08d",
+      "avatarColor": "#1B2432",
+      "plan": null,
+      "booksReadThisYear": 0,
+      "preferences": {
+        "languages": "English",
+        "readingReminders": false,
+        "wifiOnlyDownloads": true
+      },
+      "library": {
+        "purchased": [],
+        "downloaded": [],
+        "favorites": [],
+        "progress": {},
+        "purchases": []
+      }
+    }
+  ]
+}
