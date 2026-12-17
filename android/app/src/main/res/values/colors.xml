@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Matches BG_MID in src/app/screens/SplashScreen/SplashScreen.tsx. -->
-    <color name="splash_background">#0E2E4D</color>
+    <!-- SARD primary-container, same as the in-app splash. -->
+    <color name="splash_background">#1B2432</color>
 </resources>
